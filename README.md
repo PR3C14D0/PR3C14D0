@@ -43,12 +43,6 @@ Some of its rendering features include:
 - Cascade Shadow Maps (CSM)
 - Indirect Drawing
 
-<p align="center">
-  <a href="https://github.com/DravixStudios/Aetherion">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DravixStudios&repo=Aetherion&theme=github_dark&hide_border=true" />
-  </a>
-</p>
-
 ---
 
 ### 🖥️ Technical interests
