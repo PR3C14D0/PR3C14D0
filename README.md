@@ -1,34 +1,104 @@
-<h1 align="center">Hi 👋, I'm Preciado</h1>
-<h3 align="center">I'm a passionate developer</h3>
+# Hi, I'm Preciado 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pr3c14d0&label=Page%20Visitors&color=0e75b6&style=flat" alt="pr3c14d0" /> </p>
-
-- 🔭 I’m currently working on [Aetherion](https://github.com/DravixStudios/Aetherion)
-
-- 👨‍💻 All of my projects are available at [my GitHub profile](https://github.com/PR3C14D0)
-
-- 🌐 Изучение Русского
-
-<p align="left">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=45&lines=RENDERING+SOFTWARE+ENGINEER;VULKAN+%7C+DIRECT3D+12+%7C+C%2B%2B;FROM+VERTICES+TO+PIXELS;GPU+ARCHITECTURE+%26+REAL-TIME+RENDERING" />
 </p>
 
-<h3 align="left">Languages and other stuff:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://preciado.eu">Portfolio</a> ·
+  <a href="https://github.com/PR3C14D0">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/preciadojs">LinkedIn</a>
+</p>
 
-<h3 align="left">Support:</h3>
-<br/>
-<p><a href="https://www.buymeacoffee.com/pr3c14d0"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="pr3c14d0" /></a><a href="https://ko-fi.com/preciado"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="preciado" /></a></p><br><br>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pr3c14d0&show_icons=true&theme=dark&locale=en&layout=compact" alt="pr3c14d0" /></p>
+### 💼 Currently working at
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pr3c14d0&show_icons=true&theme=dark&locale=en" alt="pr3c14d0" /></p>
+**Rendering Software Engineer** at **[Electronic Arts (EA)](https://www.ea.com/)**
 
-# 🏆 Trophies 
-[![trophy](https://github-profile-trophy.vercel.app/?username=PR3C14D0&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+---
 
-<br/>
+### About me
 
-# Discord
-<br/>
+I'm a **Rendering Software Engineer** passionate about real-time graphics, GPU architecture and low-level programming.
 
-[![Discord Presence](https://lanyard.cnrad.dev/api/981969441875169360)](https://discord.com/users/981969441875169360)
+I enjoy building graphics technology, understanding how GPUs work under the hood and designing rendering systems that make the most out of modern hardware.
+
+My main focus is C++, explicit graphics APIs and rendering architecture, with a particular interest in performance, memory management and GPU synchronization.
+
+### 🔭 What I'm working on
+
+**[Aetherion Engine](https://github.com/DravixStudios/Aetherion)**
+
+My own game engine
+
+Aetherion is a high-performance, cross-platform game engine built with C++ and Vulkan, focused on modern rendering techniques and scalable engine architecture.
+
+Some of its rendering features include:
+
+- Deferred Rendering
+- Physically Based Rendering (PBR)
+- Image Based Lighting (IBL)
+- Render Graph architecture
+- Cascade Shadow Maps (CSM)
+- Indirect Drawing
+
+<p align="center">
+  <a href="https://github.com/DravixStudios/Aetherion">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DravixStudios&repo=Aetherion&theme=github_dark&hide_border=true" />
+  </a>
+</p>
+
+---
+
+### 🖥️ Technical interests
+
+| Area | Technologies |
+|:---|:---|
+| Graphics APIs | Vulkan, D3D12, D3D11, Metal |
+| Programming | C++, C#, GLSL, HLSL, Slang |
+| Mathematics | Linear Algebra, Geometry, Transformations |
+| Tools | RenderDoc, CMake, Git, Pix, Home-made tools :) |
+
+### ⚙️ Tech stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,cmake,visualstudio,git,linux,blender&theme=dark"/>
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Direct3D_12-0078D4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/HLSL-8A2BE2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/GLSL-5586A4?style=flat-square"/>
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=PR3C14D0&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PR3C14D0&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PR3C14D0&theme=github-compact&hide_border=true&area=true" width="100%"/>
+</p>
+
+---
+
+### ☕ Support
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/pr3c14d0">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45"/>
+  </a>
+  <a href="https://ko-fi.com/preciado">
+    <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="45"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pr3c14d0&style=flat-square&color=2563eb&label=PROFILE+VIEWS"/>
+</p>
