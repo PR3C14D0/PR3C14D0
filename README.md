@@ -1,4 +1,4 @@
-# Hi, I'm Preciado 👋
+# Hi, I'm Aaron 👋
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=45&lines=RENDERING+SOFTWARE+ENGINEER;VULKAN+%7C+DIRECT3D+12+%7C+C%2B%2B;FROM+VERTICES+TO+PIXELS;GPU+ARCHITECTURE+%26+REAL-TIME+RENDERING" />
