@@ -88,17 +88,6 @@ Some of its rendering features include:
 
 ---
 
-### ☕ Support
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/pr3c14d0">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45"/>
-  </a>
-  <a href="https://ko-fi.com/preciado">
-    <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="45"/>
-  </a>
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pr3c14d0&style=flat-square&color=2563eb&label=PROFILE+VIEWS"/>
 </p>
